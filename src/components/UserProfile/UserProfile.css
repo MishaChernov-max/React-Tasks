@@ -1,0 +1,33 @@
+.profile {
+  min-width: 448px;
+  min-height: 174px;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  color: #0a0a0a;
+}
+.flex {
+  display: flex;
+}
+.items-start {
+  align-items: flex-start;
+}
+.column {
+  flex-direction: column;
+  align-items: flex-start;
+}
+.g-16 {
+  gap: 16px;
+}
+.g-6 {
+  gap: 6px;
+}
+.gray-color {
+  color: #737373;
+}
+.bio-text {
+  color: #404040;
+  max-width: 318px;
+  line-height: 1.4;
+  text-align: center;
+}
