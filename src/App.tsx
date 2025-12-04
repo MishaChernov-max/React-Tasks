@@ -1,17 +1,34 @@
+import { useEffect, useState } from "react";
 import "./App.css";
-import avatar from "./assets/avatar.svg";
-import { UserProfile, type IUser } from "./components/UserProfile/UserProfile";
+import { Modal } from "./components/Modal/Modal";
+import { TestComponentForModal } from "./components/TestComponentForModal/TestComponentForModal";
+import { Button } from "./components/Button/Button";
 
 function App() {
-  const user: IUser = {
-    name: "Александра Смирнова",
-    email: "alexandra.smirnova@example.com",
-    avatarUrl: avatar,
-    bio: "Frontend разработчик с 5-летним опытом работы. Люблю создавать красивые и функциональные интерфейсы.",
-  };
+  const [visible, setVisible] = useState(false);
+  useEffect(() => {
+    const onClick = () => {
+      setVisible(false);
+    };
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, []);
   return (
     <>
-      <UserProfile user={user} />
+      <Button
+        onClick={(e) => {
+          e.stopPropagation();
+          setVisible(() => true);
+        }}
+        text="Открыть модальное окно"
+      />
+      <Modal
+        title="Заголовок модального окна"
+        visible={visible}
+        onclick={(e) => e.stopPropagation()}
+      >
+        <TestComponentForModal onClick={() => setVisible(false)} />
+      </Modal>
     </>
   );
 }
