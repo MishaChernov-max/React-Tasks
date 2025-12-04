@@ -1,5 +1,6 @@
 import "./App.css";
 import avatar from "./assets/avatar.svg";
+import { Greeting } from "./components/Greeting/Greeting";
 import { UserProfile, type IUser } from "./components/UserProfile/UserProfile";
 
 function App() {
@@ -12,6 +13,7 @@ function App() {
   return (
     <>
       <UserProfile user={user} />
+      <Greeting />
     </>
   );
 }
