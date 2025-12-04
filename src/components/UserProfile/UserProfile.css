@@ -31,3 +31,21 @@
   line-height: 1.4;
   text-align: center;
 }
+
+.min-w-672 {
+  min-width: 672px;
+}
+.p-24 {
+  padding: 24px;
+}
+
+.bg-gray {
+  background: #e0e7ff;
+}
+
+.radius-14 {
+  border-radius: 14px;
+}
+.mb-24 {
+  margin-bottom: 24px;
+}
