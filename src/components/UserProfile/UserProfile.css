@@ -8,6 +8,7 @@
 }
 .flex {
   display: flex;
+  /* display: flex; */
 }
 .items-start {
   align-items: flex-start;
